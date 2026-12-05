@@ -189,3 +189,7 @@ MIT License - Veja [LICENSE](LICENSE) para detalhes.
 - [Typescript](https://www.typescriptlang.org/docs/) - Documentação oficial
 - [Grafana](https://grafana.com/docs/) - Documentação oficial  
 - [Prometheus](https://prometheus.io/docs/) - Documentação oficial  
+
+---
+
+Se este projeto te ajuda, você pode apoiar com um café: [buymeacoffee.com/lucasleria](https://buymeacoffee.com/lucasleria)
